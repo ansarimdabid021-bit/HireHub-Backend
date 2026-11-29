@@ -45,6 +45,10 @@ router.post("/", async (req, res) => {
       description,
       requirements,
       jobType,
+      experience,
+      responsibilities,
+      requiredSkills,
+      benefits,
     } = req.body;
 
     if (!title || !company || !description) {
@@ -61,6 +65,10 @@ router.post("/", async (req, res) => {
       description,
       requirements,
       jobType,
+      experience,
+      responsibilities,
+      requiredSkills,
+      benefits,
     });
 
     res.status(201).json({
