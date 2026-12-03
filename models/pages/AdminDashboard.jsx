@@ -3,8 +3,8 @@ import { useState, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import "./AdminDashboard.css";
 
-const APPLICATIONS_API = "http://localhost:5000/api/applications";
-const JOBS_API = "http://localhost:5000/api/jobs";
+const APPLICATIONS_API = `${import.meta.env.VITE_API_URL}/api/applications`;
+const JOBS_API = `${import.meta.env.VITE_API_URL}/api/jobs`;
 
 const emptyJob = {
   title: "",

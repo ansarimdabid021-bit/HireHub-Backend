@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import "./JobDetails.css";
 import "../App.css";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = `${import.meta.env.VITE_API_URL}/api`;
 
 function cleanText(value = "") {
   return String(value)

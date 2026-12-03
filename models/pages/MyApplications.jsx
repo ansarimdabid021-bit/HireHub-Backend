@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import "./MyApplications.css";
 
-const APPLICATIONS_API = "http://localhost:5000/api/applications";
+const APPLICATIONS_API = `${import.meta.env.VITE_API_URL}/api/applications`;
 
 function MyApplications() {
   const [applications, setApplications] = useState([]);
